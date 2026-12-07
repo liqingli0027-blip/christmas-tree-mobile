@@ -1,0 +1,9 @@
+星光圣诞树 · 手机版网页 V1.0（基于 Timo8848 开源项目）
+
+使用：将本文件夹整体上传到支持 HTTPS 的静态网站（GitHub Pages / Cloudflare Pages 等），不要单独上传 index.html。访问网站即可上传照片、编辑祝福语、切换颜色并保存 PNG。
+
+首次使用：请在 Safari 或 Chrome 中打开 HTTPS 链接。若手势模型加载失败，仍可通过触屏拖动旋转。苹果手机保存时可能弹出图片页面，请长按图片保存。
+
+注意：此版本依赖 CDN 加载 Three.js 和 MediaPipe，必须联网。此版本未经过安卓和 iPhone 真机测试；也未包含支付、访问码或用户账户系统。
+
+开源说明：基于 https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo 修改。保留原始 LICENSE；本产品不得声称原始源码为独家原创。
