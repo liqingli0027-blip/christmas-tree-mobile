@@ -369,3 +369,33 @@ input[type='file'] {
 .maker-actions{display:flex;gap:8px;margin-top:12px}.maker-action{flex:1;display:flex;justify-content:center;align-items:center;min-height:42px;border:0;border-radius:10px;background:#f5d79c;color:#30220b;font-size:13px;font-weight:700;position:relative;overflow:hidden}.maker-action input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.maker-action:disabled{opacity:.65}.maker-note{font-size:11px;color:#bfc6d6;margin:8px 0 0;line-height:1.5}
 @media(max-width:650px){#ui-layer h1{font-size:clamp(18px,5vw,30px);top:7vh;max-width:92vw;overflow-wrap:anywhere;text-align:center}.controls-wrapper{display:none!important}.mobile-maker{font-size:14px}#webcam-wrapper{transform:scale(.65);transform-origin:top right}}
 @media(min-width:651px){.mobile-maker{left:auto;right:18px;bottom:18px;width:360px}}
+
+/* ===== 2026 优雅祝福语布局：仅改变显示，不干预3D和交互 ===== */
+#ui-layer { padding-top:0; align-items:initial; }
+#tree-heading {
+  position:absolute; left:clamp(24px,4.5vw,76px); top:clamp(155px,25vh,300px);
+  width:min(29vw,430px); max-width:430px; margin:0; padding:0;
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  font-weight:400; font-size:clamp(22px,2.35vw,37px); line-height:1.85;
+  letter-spacing:.12em; text-align:center; overflow-wrap:anywhere;
+  color:#f4ddb3; background:none; -webkit-text-fill-color:#f4ddb3;
+  text-shadow:0 2px 22px rgba(236,191,115,.26),0 1px 3px rgba(0,0,0,.6);
+  opacity:1; pointer-events:none; z-index:12;
+}
+#tree-heading::before {content:"✦  M E R R Y  C H R I S T M A S  ✦";display:block; font-family:Georgia,serif;font-size:10px;line-height:2;letter-spacing:.18em;color:#d9b977; -webkit-text-fill-color:#d9b977;margin-bottom:10px;}
+.mobile-maker {font-family: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;}
+.maker-title {font-weight:600;letter-spacing:.035em;}
+@media (max-width: 900px) and (min-width: 651px) {
+ #tree-heading {left:3vw;width:32vw;top:22vh;font-size:clamp(20px,2.6vw,28px);}
+}
+@media (max-width: 650px) {
+ #ui-layer #tree-heading {
+   position:absolute;top:max(54px,env(safe-area-inset-top));left:12px;right:auto;
+   width:min(43vw,170px);max-width:43vw;
+   font-size:clamp(15px,4vw,21px);line-height:1.8;letter-spacing:.08em;
+   text-align:left;overflow-wrap:anywhere;
+ }
+ #tree-heading::before {font-size:8px;letter-spacing:.04em;line-height:1.6;margin-bottom:5px;content:"✦ CHRISTMAS WISHES";}
+ .mobile-maker {max-height:70dvh;overflow-y:auto;}
+}
+@media (max-width: 380px) {#ui-layer #tree-heading {width:40vw;font-size:15px;}}
